@@ -252,12 +252,12 @@ window.PROFILE = {
     }
   ],
   "github": {
-    "fetchedAt": "2026-12-09",
-    "contributions": 26,
+    "fetchedAt": "2026-12-10",
+    "contributions": 28,
     "hiddenPrivate": 6,
     "longestStreak": 3,
-    "currentStreak": 0,
-    "repos": 8,
+    "currentStreak": 1,
+    "repos": 9,
     "stars": 0,
     "followers": 1,
     "pullRequests": 14,
@@ -265,22 +265,27 @@ window.PROFILE = {
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "pct": 87.5
+        "pct": 61.2
+      },
+      {
+        "name": "Python",
+        "color": "#3572A5",
+        "pct": 29.6
       },
       {
         "name": "CSS",
         "color": "#663399",
-        "pct": 11.6
+        "pct": 8.1
       },
       {
         "name": "Shell",
         "color": "#89e051",
-        "pct": 0.5
+        "pct": 0.8
       },
       {
         "name": "HTML",
         "color": "#e34c26",
-        "pct": 0.4
+        "pct": 0.3
       }
     ]
   },
@@ -373,13 +378,13 @@ window.PROFILE = {
         {
           "n": 7,
           "live": "contributions",
-          "title": "made 26 contributions in the last year",
+          "title": "made 28 contributions in the last year",
           "status": "pass",
           "note": null,
           "ms": 96,
           "steps": [
             "const cal = await gh.contributions()",
-            "expect(cal.total).toBe(26)"
+            "expect(cal.total).toBe(28)"
           ]
         },
         {
@@ -397,13 +402,13 @@ window.PROFILE = {
         {
           "n": 9,
           "live": "repos",
-          "title": "maintains 8 public repos with 0 stars",
+          "title": "maintains 9 public repos with 0 stars",
           "status": "pass",
           "note": null,
           "ms": 73,
           "steps": [
             "const repos = await gh.repos()",
-            "expect(repos.length).toBe(8)"
+            "expect(repos.length).toBe(9)"
           ]
         }
       ]
@@ -479,5 +484,5 @@ window.PROFILE = {
       "hex": "#F03C2E"
     }
   },
-  "runDate": "2026-12-09"
+  "runDate": "2026-12-10"
 };
