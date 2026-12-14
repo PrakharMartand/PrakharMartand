@@ -252,15 +252,15 @@ window.PROFILE = {
     }
   ],
   "github": {
-    "fetchedAt": "2026-12-13",
-    "contributions": 28,
+    "fetchedAt": "2026-12-14",
+    "contributions": 29,
     "hiddenPrivate": 6,
     "longestStreak": 3,
-    "currentStreak": 0,
+    "currentStreak": 1,
     "repos": 9,
     "stars": 0,
     "followers": 1,
-    "pullRequests": 14,
+    "pullRequests": 15,
     "languages": [
       {
         "name": "JavaScript",
@@ -378,13 +378,13 @@ window.PROFILE = {
         {
           "n": 7,
           "live": "contributions",
-          "title": "made 28 contributions in the last year",
+          "title": "made 29 contributions in the last year",
           "status": "pass",
           "note": null,
           "ms": 96,
           "steps": [
             "const cal = await gh.contributions()",
-            "expect(cal.total).toBe(28)"
+            "expect(cal.total).toBe(29)"
           ]
         },
         {
@@ -484,5 +484,5 @@ window.PROFILE = {
       "hex": "#F03C2E"
     }
   },
-  "runDate": "2026-12-13"
+  "runDate": "2026-12-14"
 };
