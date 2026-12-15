@@ -252,40 +252,45 @@ window.PROFILE = {
     }
   ],
   "github": {
-    "fetchedAt": "2026-12-14",
-    "contributions": 29,
+    "fetchedAt": "2026-12-15",
+    "contributions": 31,
     "hiddenPrivate": 6,
     "longestStreak": 3,
-    "currentStreak": 1,
+    "currentStreak": 2,
     "repos": 9,
     "stars": 0,
     "followers": 1,
-    "pullRequests": 15,
+    "pullRequests": 16,
     "languages": [
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "pct": 61.2
+        "pct": 40.7
+      },
+      {
+        "name": "TypeScript",
+        "color": "#3178c6",
+        "pct": 32.3
       },
       {
         "name": "Python",
         "color": "#3572A5",
-        "pct": 29.6
+        "pct": 18.5
       },
       {
         "name": "CSS",
         "color": "#663399",
-        "pct": 8.1
+        "pct": 7.8
       },
       {
         "name": "Shell",
         "color": "#89e051",
-        "pct": 0.8
+        "pct": 0.5
       },
       {
         "name": "HTML",
         "color": "#e34c26",
-        "pct": 0.3
+        "pct": 0.2
       }
     ]
   },
@@ -378,13 +383,13 @@ window.PROFILE = {
         {
           "n": 7,
           "live": "contributions",
-          "title": "made 29 contributions in the last year",
+          "title": "made 31 contributions in the last year",
           "status": "pass",
           "note": null,
           "ms": 96,
           "steps": [
             "const cal = await gh.contributions()",
-            "expect(cal.total).toBe(29)"
+            "expect(cal.total).toBe(31)"
           ]
         },
         {
@@ -484,5 +489,5 @@ window.PROFILE = {
       "hex": "#F03C2E"
     }
   },
-  "runDate": "2026-12-14"
+  "runDate": "2026-12-15"
 };
